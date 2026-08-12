@@ -1,5 +1,45 @@
 @import "../node_modules/tailwindcss/index.css";
 
+@font-face {
+  font-family: "Geist";
+  src: url("/fonts/geist-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("/fonts/cormorant-garamond-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("/fonts/cormorant-garamond-italic-latin.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("/fonts/bodoni-moda-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("/fonts/bodoni-moda-italic-latin.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400 500;
+  font-display: swap;
+}
+
 :root {
   --white: #ffffff;
   --warm-white: #faf8f6;
@@ -9,6 +49,9 @@
   --charcoal: #211c1f;
   --muted: #746b70;
   --border: #e8dfe4;
+  --font-geist-sans: "Geist", Arial, sans-serif;
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-bodoni: "Bodoni Moda", "Times New Roman", serif;
   --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
   --section-pad: clamp(6.5rem, 11vw, 11rem);
 }

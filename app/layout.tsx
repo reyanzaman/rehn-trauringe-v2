@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import { Bodoni_Moda, Cormorant_Garamond, Geist } from "next/font/google";
 import { headers } from "next/headers";
-import type { CSSProperties } from "react";
 import "./globals.css";
 
 const designContract = `<!--
@@ -12,25 +10,6 @@ FIRST VIEWPORT: The preserved 100vw by 100vh ring film remains dominant beneath 
 FORM: A continuous jewellery-house atelier ledger shaped by the supplied brief; seed rehn-ring-scroll-02.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
 -->`;
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
-});
-
-const bodoni = Bodoni_Moda({
-  variable: "--font-bodoni",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  style: ["normal", "italic"],
-});
 
 export async function generateMetadata(): Promise<Metadata> {
   const requestHeaders = await headers();
@@ -73,16 +52,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${cormorant.variable} ${bodoni.variable} antialiased`}
-        style={
-          {
-            "--font-geist-sans": geistSans.style.fontFamily,
-            "--font-cormorant": cormorant.style.fontFamily,
-            "--font-bodoni": bodoni.style.fontFamily,
-          } as CSSProperties
-        }
-      >
+      <body className="antialiased">
         <span
           className="design-contract"
           aria-hidden="true"
